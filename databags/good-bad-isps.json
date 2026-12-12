@@ -60,7 +60,20 @@
         "exit": "Yes",
         "comment": "40-120TB bandwidth - Tor exit nodes allowed on VPS and rootservers - \"Yes, it is. Everything is allowed that the T&Cs do not exclude.\" Locations: US,DE,AT,NL",
         "last_updated": "09/27/2021"
-      }
+      },
+
+      {
+      "name": "EDIS Global",
+      "url": "https://www.edisglobal.com/",
+      "asn": [
+        "AS57169"
+      ],
+      "bridge": "Yes",
+      "relay": "Yes",
+      "exit": "No",
+      "comment": "Confirmed in their Acceptable Use Policy (https://docs.edisglobal.com/getting-started/acceptable-use-policy): Tor entry/guard nodes, middle relays, and Snowflake/bridges are allowed, while Tor exit nodes are prohibited. Available locations: Australia (Sydney), Austria (Graz, Vienna NDC2, Vienna Interxion), Belgium (Brussels), Bulgaria (Sofia), Canada (Montreal), Chile (Viña del Mar), Colombia (Bogotá), Croatia (Zagreb), Cyprus (Limassol), Czech Republic (Prague), Denmark (Copenhagen), Estonia (Tallinn), Finland (Helsinki), France (Marseille, Paris), Germany (Frankfurt, Karlstein), Greece (Thessaloniki), Hong Kong (Kwai Chung), Hungary (Budapest), Iceland (Hafnarfjörður), Israel (Tel Aviv), Italy (Milan, Palermo), Japan (Tokyo), Latvia (Riga), Lithuania (Vilnius), Moldova (Chișinău), Netherlands (Amsterdam), North Macedonia (Skopje), Norway (Oslo), Poland (Warsaw), Romania (Bucharest), Russia (Moscow, St. Petersburg), Serbia (Belgrade), Singapore, Slovenia (Ljubljana), Spain (Seville), Sweden (Stockholm, Stockholm Interxion), Switzerland (Zurich), UAE (Dubai), UK (London, London Docklands), and USA (Los Angeles, Miami, New York City).",
+      "last_updated": "11/23/2026"
+    }
     ],
     "Bulgaria": [
       {
@@ -330,6 +343,18 @@
         "last_updated": "10/2025"
       }
     ],
+      "Estonia": [
+    {
+      "name": "is*hosting",
+      "url": "https://ishosting.com/",
+      "asn": [],
+      "bridge": "No",
+      "relay": "No",
+      "exit": "No",
+      "comment": "Confirmed via email on November 20, 2026: The provider does not permit the requested Tor hosting activities. This provider offers servers in multiple countries.",
+      "last_updated": "11/20/2026"
+    }
+  ],
     "Finland": [
       {
         "name": "Creanova",
@@ -835,6 +860,22 @@
         "last_updated": "11/2026"
       }
     ],
+
+    "Greece": [
+    {
+      "name": "Pointer",
+      "url": "https://www.pointer.gr/en",
+      "asn": [
+        "AS209150"
+      ],
+      "bridge": "No",
+      "relay": "No",
+      "exit": "No",
+      "comment": "Confirmed in their Terms of Service (Acceptable Use and Resource Misuse, paragraph 3): The Customer is not permitted to operate or execute the following technologies/applications: Tor, port scanning, ping floods, packet spoofing, forging router information, DoS attacks, sniffers, crypto mining, etc.",
+      "last_updated": "11/19/2026"
+    }
+  ],
+
     "Hungary": [
       {
         "name": "M247 Europe",
@@ -1103,7 +1144,17 @@
         "exit": "No",
         "comment": "Confirmed via email by staff on November 13, 2026: Cherry Servers only prohibits Exit Nodes; non-exit relays and Obfs4 bridges are allowed.",
         "last_updated": "11/13/26"
-      }
+      },
+      {
+      "name": "Caasify",
+      "url": "https://caasify.com/",
+      "asn": [],
+      "bridge": "Yes",
+      "relay": "Yes",
+      "exit": "No",
+      "comment": "Confirmed via email on November 23, 2026: 'You may proceed with hosting Tor non-exit relays, obfs4 bridges, or Snowflake proxies on our VPS services. Please note that if we receive any abuse complaints related to your service, we reserve the right to suspend or terminate your account.' Available locations: Australia, Brazil, Canada, Chile, Finland, France, Germany, India, Indonesia, Israel, Italy, Japan, Mexico, Netherlands, Poland, Singapore, South Africa, South Korea, Spain, Sweden, Turkey, UAE, UK, and USA.",
+      "last_updated": "11/23/2026"
+    }
     ],
     "Luxembourg": [
       {
@@ -2258,7 +2309,32 @@
         "exit": "No",
         "comment": "Locations: US,UK,NL,JP,HK,AU,SE,NO,AT,CH",
         "last_updated": "2016/05"
-      }
+      },
+      
+      {
+      "name": "ProfitServer",
+      "url": "https://profitserver.net/",
+      "asn": [
+        "AS200758"
+      ],
+      "bridge": "No",
+      "relay": "No",
+      "exit": "No",
+      "comment": "Confirmed in their Terms of Service (Section 7 - Forbidden Actions): Cryptocurrency mining and operating Tor nodes are prohibited. VPS locations: US, DE, ES, PL, RU, BG, CH, CZ, UK (London), GR, IT, LV, RO (Bucharest), HK, SG.",
+      "last_updated": "11/19/2026"
+    },
+    {
+      "name": "NetGrid",
+      "url": "https://netgrid.host/",
+      "asn": [
+        "AS202051"
+      ],
+      "bridge": "Yes",
+      "relay": "Yes",
+      "exit": "No",
+      "comment": "Confirmed via email on November 20, 2026: Allows Obfs4 bridges and non-exit relays ('We have no restrictions other than those described here: https://netgrid.host/terms'). Available locations: Netherlands (Meppel), Germany (Düsseldorf), Poland (Gdańsk), Latvia (Riga), Czech Republic (Prague), Switzerland (Geneva), USA (Miami), Bulgaria (Sofia), Greece (Thessaloniki), Spain (Barcelona), Romania (Bucharest), and Ukraine (Kyiv).",
+      "last_updated": "11/20/2026"
+    }
     ],
     "US": [
       {
