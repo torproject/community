@@ -20,7 +20,7 @@ html: two-columns-page.html
 ---
 body:
 This guide shows you how to set up an Onion Service for your website.
-For the technical details of how the Onion Service protocol works, see our Onion Service protocol page.
+For the technical details of how the Onion Service protocol works, see our [Onion Service protocol](../overview/) page.
 
 ## Step 0: Get a working Tor
 
