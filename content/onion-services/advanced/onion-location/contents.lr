@@ -43,7 +43,7 @@ If you get an error message, something has gone wrong and you cannot continue un
 **Step 2.** Add the Onion-Location header to your Virtual Host configuration file
 
 ```
-Header set Onion-Location "http://your-onion-address.onion%{REQUEST_URI}s"
+Header set Onion-Location expr=http://your-onion-address.onion%{REQUEST_URI}
 ```
 
 Where `your-onion-address.onion` is the Onion Service address you want to redirect and `{REQUEST_URI}` is the [path component of the requested URI](https://httpd.apache.org/docs/2.4/mod/mod_rewrite.html), such as "/index.html".
@@ -55,7 +55,7 @@ Virtual Host example:
        ServerName <your-website.tld>
        DocumentRoot /path/to/htdocs
 
-       Header set Onion-Location "http://your-onion-address.onion%{REQUEST_URI}s"
+       Header set Onion-Location expr=http://your-onion-address.onion%{REQUEST_URI}
 
        SSLEngine on
        SSLCertificateFile "/path/to/www.example.com.cert"
